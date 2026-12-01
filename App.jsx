@@ -1,11 +1,10 @@
-import SearchBar from "./components/SearchBar";
-import ProfileCard from "./components/ProfileCard";
-import StatsGrid from "./components/StatsGrid";
-import LanguageChart from "./components/LanguageChart";
-import RepoList from "./components/RepoList";
-import { useGitHub } from "./hooks/useGitHub";
+import SearchBar from "./SearchBar";
+import ProfileCard from "./ProfileCard";
+import StatsGrid from "./StatsGrid";
+import LanguageChart from "./LanguageChart";
+import RepoList from "./RepoList";
+import { useGitHub } from "./useGitHub";
 import "./index.css";
-
 // ─────────────────────────────────────────────
 // WHY IS App.jsx THE ROOT?
 //
